@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HiView Block</string>
+    <string name="module_description">Blocks Honor HiView components (com.hihonor.hiview / hiviewpush / hiviewtunnel): the process is never forked, and the system app updater, App Market and package installer are prevented from updating or reinstalling them.</string>
+</resources>

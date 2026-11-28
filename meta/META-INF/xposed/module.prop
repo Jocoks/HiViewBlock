@@ -1,0 +1,5 @@
+minApiVersion=102
+targetApiVersion=102
+staticScope=false
+exceptionMode=protective
+description=Blocks Honor HiView components (com.hihonor.hiview / hiviewpush / hiviewtunnel). The process is never started, and updates / reinstalls from the system app updater, App Market and package installer are rejected.
